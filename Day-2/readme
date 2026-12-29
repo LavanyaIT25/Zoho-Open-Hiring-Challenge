@@ -1,0 +1,24 @@
+ZOHO - DAY 2 SETUP VERIFICATION
+
+IDE Used: Visual Studio Code
+
+Programming Language: Python
+
+Tools Verified:
+1. Python - Python 3.15.3
+2. Visual Studio Code - Version 1.141.0
+3. Git - Successfully verified
+
+Practical Test:
+Created and executed setup_test.py successfully.
+
+Output:
+Python Setup Successful
+Zoho Week 1 - Day 2
+IDE, Runtime and Git Verified
+
+What I Learned:
+I learned how to verify Python, VS Code, and Git installations. I also learned how to create and execute a Python file using the VS Code terminal.
+
+Learning Outcome:
+Successfully verified my basic programming development environment.
